@@ -1,9 +1,7 @@
 # rt(w||w)tr
 # reading through (writing or word-diff) through reading ...
 
-# Notes:
-
-Text preparation workflow goes like this:
+# Text preparation workflow:
 
 1. Plain text a & b files (which may have some inline html) are prepared from a word-processed essay (in this case).
 2. We _manually_ add optional `<cb/>, <tb/>, <pb/>` and, *mandatory* for multi-screen/section pieces, `<sb/>` tags.
