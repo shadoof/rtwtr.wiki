@@ -13,7 +13,7 @@
 	3. ... except lines that end in tags: `"> $"` &rarr; `">"`
 6. The a and b files can now be laid out in spans by parsing this ab\_worddiff.txt output in the webapp.
 
-# git word diff
+# git word-diff
 
 `git diff --no-index --word-diff=porcelain a_file.txt b_file.txt > ab_worddiff.txt`
 
