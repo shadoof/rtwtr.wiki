@@ -22,7 +22,7 @@ Here is a brief example of text marked up for _rtwtr_ followed by more detailed 
 
 a_file | b_file
 -|-
-Here\</cb> is an brief example of text marked up for \<i>rtwtr\</i> followed by markup conventions and details.<br/>\<ub><br/>The unit above is defined by the full-stop sentence-level punctuation. But this unit has more than one sentence in it. Nonetheless, it will match the corresponding single sentence unit in the b_file.<br/>\</ub><br/>\</sb> | In this table\</cb> is a short example of text marked up for \<i>rtwtr\</i> followed by more detailed explanation of \<i>rtwtr\</i> markup conventions.<br/>\</sb>
+Here\<cb/> is an brief example of text marked up for \<i>rtwtr\</i> followed by markup conventions and details.<br/>\<ub><br/>The unit above is defined by the full-stop sentence-level punctuation. But this unit has more than one sentence in it. Nonetheless, it will match the corresponding single-sentence unit in the b_file.<br/>\</ub><br/>And this sentence has been\<tb/> divided into two units by so-called thought-break tags, the final one here, redundant.\<tb/><br/>There are five units, count ’em, in this section.<br/>\<sb/> | In this table\<cb/> is a short example of text marked up for \<i>rtwtr\</i> followed by more detailed explanation of \<i>rtwtr\</i> markup conventions.<br/>The unit above is one sentence and so is this one; it will match the corresponding multi-sentence unit in the a_file simply due to its full-stop.<br/>And this sentence is on its own.\<pb/> Its thought was divided and it will even get its own paragraph in the rendered visualization.<br/>There are five units in both texts.<br/>\<sb/>
 
 ### _rtwtr_ markup in detail
 
