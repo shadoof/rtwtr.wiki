@@ -1,10 +1,36 @@
 # _rtwtr_ markup
 
+_rtwtr_ works by visualizing and animating differences between corresponding parts of two different texts. _rtwtr_ expects to find matching _units_ in the two texts. By default, it looks for corresponding sentences. What if the number of sentences in the two texts is not the same? _rtwtr_ provides a set of markup tags, primarily to establish matching units, but also to control some aspects of the textual layout.
+
+Here, in summary, are the extra tags that _rtwtr_ recognizes:
+
+### _rtwtr_-specific tags
+
+_Unit_-defining, with no effect on html:
+
+* `<tb/>` Thought Break: marks a _unit_.
+* `<ub>...</ub>` Marks a unit and _overrides_ any other unit-level punctuation or markup _within_ this _unit_.
+
+Significant for algorithm that finds differences between the texts, and/or having an effect on html rendering:
+
+* `<cb/>` Comma or Colon or Clause Break: used to improve or alter word-diff behavior.
+* `<br/>` As in html: renders a new line.
+* `<pb/>` Paragraph Break: render an html-style paragraph break.
+* `<sb/>` Section Break: mark the end of a section.
+
+Here is a brief example of text marked up for _rtwtr_ followed by more detailed explanation of _rtwtr_ markup conventions.
+
+a_file | b_file
+-|-
+Here\</cb> is an brief example of text marked up for \<i>rtwtr\</i> followed by markup conventions and details.<br/>\<ub><br/>The unit above is defined by the full-stop sentence-level punctuation. But this unit has more than one sentence in it. Nonetheless, it will match the corresponding single sentence unit in the b_file.<br/>\</ub><br/>\</sb> | In this table\</cb> is a short example of text marked up for \<i>rtwtr\</i> followed by more detailed explanation of \<i>rtwtr\</i> markup conventions.<br/>\</sb>
+
+### _rtwtr_ markup in detail
+
 Unless otherwise noted, _rtwtr_-specific markup _follows_ the text it defines.
 
 **sections**. _Sections_ are corresponding parts of the files which will be rendered and animated on separate screens or web pages. ***The files must have an equal number of sections.*** A section is punctuated by a `<sb/>` tag on a separate line.
 
-**span**. The rtwtwr parser generates html that works with _spans_ of various classes to produce its animations/visualizations.
+**span**. The _rtwtr_ parser generates html that works with _spans_ of various classes to produce its animations/visualizations.
 
 **shared span**. A run of one or more matching 'words' (as defined by word-diff) that is shared in both the a\_file and b\_file. The rendered positions of _shared spans_ in the a\_file become potential **anchors** or registration points for the units from the b\_file when they are faded in.
 
@@ -23,17 +49,3 @@ In addition, the _rtwtr_ parser interprets a number of tags that can be added to
 * If you want to generate a new line in the _rendered_ html, you can use the standard `<br/>` or `<br />` html tag.
 
 * If you want to generate a html-style paragraph break _within_ a _unit_ then you should use the _rtwtr_ `<pb/>` tag. This is because ***html `<p>` or `<p>...</p>` markup should not be used inside _rtwtr units_.*** (On the other hand, explicit html paragraphs in the source files can enclose any number of _rtwtr units_.)
-
-### Summarizing _rtwtr_-specific tags
-
-Semantic, with no effect on html:
-
-* `<tb/>` Thought Break: marks a _unit_.
-* `<ub>...</ub>` marks a unit and _overrides_ any other unit-level punctuation or markup _within_ this _unit_.
-
-Significant for the word-diff algorithm and/or having an effect on html rendering:
-
-* `<cb/>` Comma or Colon or Clause Break: used to improve or alert word-diff behavior.
-* `<br/>` As in html: renders a new line.
-* `<pb/>` Paragraph Break: render an html-style paragraph break.
-* `<sb/>` Section Break: mark the end of a section.
