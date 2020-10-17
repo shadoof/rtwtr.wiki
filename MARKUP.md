@@ -12,9 +12,9 @@ Unless otherwise noted, _rtwtr_-specific markup _follows_ the text it defines.
 
 * By default, _units_ are parsed out based on sentence-level punctuation, e.g.: `. or ? or !`
 
-* _Units_ may be marked explicitly, using `<tb/>` tags. These have no effect on the rendered html. You can think of these tags as indicating a '**t**hought **b**reak'. ***If a `<tb/>` tag is added immediately after sentence-level punctuation, it is treated as redundant and ignored.*** [ @Sally: please check: this should be true or made to be true by the parser. Also I don't thing tb's should have to be on their own line in a text file. @John:yes, this is true. You can remove this line after you read it.]
+* _Units_ may be marked explicitly, using `<tb/>` tags. These have no effect on the rendered html. You can think of these tags as indicating a '**t**hought **b**reak'. ***If a `<tb/>` tag is added immediately after sentence-level punctuation, it is treated as redundant and ignored.***
 
-* Sometimes, in one or other file there are _units_ which are more complex or contain unit-level punctuation/markup and/or have a greater extent than their corresponding _unit_ in the other file. These are marked with `<ub> ... </ub>` tag pairs. ***Currently, these tags should be placed on separate lines of text in the source `a and b` files.*** These tags have no effect on html. [ @Sally: please check: I hope this is true. Is it possible to remove the constraint that the members of these tag pairs have to be on separate lines? @John: yes, both section breaks and unit pairs need to be placed on separate lines. We already have a ticket for this and let's deal with it after we sort out the layout issues.]
+* Sometimes, in one or other file there are _units_ which are more complex or contain unit-level punctuation/markup and/or have a greater extent than their corresponding _unit_ in the other file. These are marked with `<ub> ... </ub>` tag pairs. ***Currently, these tags should be placed on separate lines of text in the source `a and b` files.*** These tags have no effect on html.
 
 In addition, the _rtwtr_ parser interprets a number of tags that can be added to (1) alter or improve word-diff output or (2) affect the way the page is rendered as html.
 
