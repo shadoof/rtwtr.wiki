@@ -11,7 +11,7 @@ _Unit_-defining, with no effect on html:
 * `<tb/>` Thought Break: marks a _unit_.
 * `<ub>...</ub>` Marks a unit and _overrides_ any other unit-level punctuation or markup _within_ this _unit_.
 
-Significant for algorithm that finds differences between the texts, and/or having an effect on html rendering:
+Significant for the algorithm that finds differences between the texts, and/or having an effect on html rendering:
 
 * `<cb/>` Comma or Colon or Clause Break: used to improve or alter word-diff behavior.
 * `<br/>` As in html: renders a new line.
